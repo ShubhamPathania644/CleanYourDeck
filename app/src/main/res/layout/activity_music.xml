@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- USB / local music. 1280 x 720, scaled by DesignCanvas. -->
+<com.cleanyourdeck.DesignCanvas xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="99dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="32dp"
+                android:paddingEnd="32dp">
+                <LinearLayout android:id="@+id/btn_back" android:layout_width="wrap_content" android:layout_height="64dp" android:background="@drawable/bg_row" android:clickable="true"
+                    android:focusable="true" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="8dp" android:paddingEnd="16dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ln_chevron_left" android:tint="@color/text" />
+                    <TextView style="@style/T.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:textSize="24dp" android:text="Home" />
+                </LinearLayout>
+                <TextView android:id="@+id/song_count" style="@style/T.Secondary" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="28dp" android:layout_weight="1" android:textSize="22dp" />
+
+                <LinearLayout android:id="@+id/btn_shuffle" android:layout_width="wrap_content" android:layout_height="64dp" android:background="@drawable/bg_button" android:clickable="true"
+                    android:focusable="true" android:gravity="center" android:orientation="horizontal" android:paddingStart="22dp" android:paddingEnd="24dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ln_shuffle" android:tint="@color/text" />
+                    <TextView style="@style/T.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:text="Shuffle" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/btn_folder" android:layout_width="wrap_content" android:layout_height="64dp" android:layout_marginStart="16dp" android:background="@drawable/bg_button"
+                    android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="horizontal" android:paddingStart="22dp" android:paddingEnd="24dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ln_folder" android:tint="@color/text" />
+                    <TextView style="@style/T.Body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:text="Pick USB folder" />
+                </LinearLayout>
+                <ImageButton android:id="@+id/btn_rescan" android:layout_width="64dp" android:layout_height="64dp" android:layout_marginStart="16dp" android:background="@drawable/ripple_round"
+                    android:padding="20dp" android:scaleType="fitCenter" android:src="@drawable/ln_refresh" android:tint="@color/text" android:contentDescription="Rescan" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="28dp" android:layout_marginEnd="28dp" android:background="@color/border" />
+
+            <TextView style="@style/T.Eyebrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="40dp" android:layout_marginTop="30dp" android:text="Your collection" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="bottom" android:orientation="horizontal"
+                android:paddingStart="40dp" android:paddingEnd="40dp">
+                <TextView style="@style/T.ScreenTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Music for the miles." />
+                <ImageView android:id="@+id/source_icon" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ln_usb" android:tint="@color/beige" />
+                <TextView android:id="@+id/source_label" style="@style/T" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp"
+                    android:textColor="@color/beige" android:textSize="18dp" android:fontVariationSettings="'wght' 500" />
+            </LinearLayout>
+
+            <ListView
+                android:id="@+id/list"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="22dp"
+                android:layout_weight="1"
+                android:divider="@color/border"
+                android:dividerHeight="1dp"
+                android:listSelector="@android:color/transparent"
+                android:paddingStart="28dp"
+                android:paddingEnd="28dp"
+                android:scrollbars="none" />
+
+            <TextView android:id="@+id/empty" style="@style/T.Secondary" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:gravity="center" android:maxLines="3" android:paddingStart="80dp" android:paddingEnd="80dp" android:visibility="gone" />
+
+            <!-- Mini player -->
+            <FrameLayout android:layout_width="match_parent" android:layout_height="101dp" android:background="@color/surface">
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+                <include android:id="@+id/mini_player" layout="@layout/mini_player" android:layout_width="match_parent" android:layout_height="64dp"
+                    android:layout_gravity="center_vertical" android:layout_marginStart="40dp" android:layout_marginEnd="40dp" />
+            </FrameLayout>
+        </LinearLayout>
+    </FrameLayout>
+</com.cleanyourdeck.DesignCanvas>

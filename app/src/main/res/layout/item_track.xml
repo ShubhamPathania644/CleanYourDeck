@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One song row (88 high): number, title + artist · source, album, length, play. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="88dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp">
+    <FrameLayout android:layout_width="52dp" android:layout_height="wrap_content">
+        <TextView android:id="@+id/tr_num" style="@style/T.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@+id/tr_note" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ln_music" android:tint="@color/beige" android:visibility="gone" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tr_title" style="@style/T" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="22dp" android:fontVariationSettings="'wght' 600" />
+        <TextView android:id="@+id/tr_sub" style="@style/T.Meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textSize="18dp" />
+    </LinearLayout>
+    <TextView android:id="@+id/tr_album" style="@style/T" android:layout_width="280dp" android:layout_height="wrap_content" android:layout_marginStart="24dp" android:textColor="@color/text_dim" android:textSize="20dp" />
+    <TextView android:id="@+id/tr_time" style="@style/T" android:layout_width="64dp" android:layout_height="wrap_content" android:gravity="end" android:textColor="@color/text_dim" android:textSize="20dp" />
+    <ImageView android:id="@+id/tr_play" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginStart="24dp" android:src="@drawable/ln_play_outline" android:tint="@color/text" />
+</LinearLayout>

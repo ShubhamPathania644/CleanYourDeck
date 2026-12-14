@@ -1,0 +1,68 @@
+<resources>
+    <style name="Theme.Deck" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorAccent">@color/beige</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowShowWallpaper">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">@color/text</item>
+    </style>
+
+    <!-- Text. Sizes are in dp on purpose: every screen is drawn on a fixed
+         1280 x 720 canvas that is scaled to the head unit (see DesignCanvas). -->
+    <style name="T">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <style name="T.Eyebrow">
+        <item name="android:textSize">14dp</item>
+        <item name="android:textColor">@color/beige</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:fontVariationSettings">"'wght' 600"</item>
+    </style>
+    <style name="T.Clock">
+        <item name="android:textSize">76dp</item>
+        <item name="android:fontVariationSettings">"'wght' 500"</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="T.SongTitle">
+        <item name="android:textSize">38dp</item>
+        <item name="android:fontVariationSettings">"'wght' 600"</item>
+    </style>
+    <style name="T.ScreenTitle">
+        <item name="android:textSize">32dp</item>
+        <item name="android:fontVariationSettings">"'wght' 600"</item>
+    </style>
+    <style name="T.TileLabel">
+        <item name="android:textSize">21dp</item>
+        <item name="android:fontVariationSettings">"'wght' 600"</item>
+    </style>
+    <style name="T.Body">
+        <item name="android:textSize">22dp</item>
+        <item name="android:fontVariationSettings">"'wght' 500"</item>
+    </style>
+    <style name="T.Secondary">
+        <item name="android:textSize">20dp</item>
+        <item name="android:textColor">@color/text_dim</item>
+    </style>
+    <style name="T.Meta">
+        <item name="android:textSize">16dp</item>
+        <item name="android:textColor">@color/text_dim</item>
+    </style>
+
+    <!-- Round icon button (prev / next / shuffle / repeat) -->
+    <style name="IconBtn">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:background">@drawable/ripple_round</item>
+        <item name="android:padding">22dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:tint">@color/text</item>
+    </style>
+</resources>

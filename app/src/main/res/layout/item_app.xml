@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App tile (282 x 212): the app's own icon and colours, label below. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="212dp"
+    android:background="@drawable/bg_card"
+    android:gravity="center"
+    android:orientation="vertical">
+    <ImageView android:id="@+id/app_icon" android:layout_width="80dp" android:layout_height="80dp" />
+    <TextView android:id="@+id/app_label" style="@style/T" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+        android:gravity="center" android:paddingStart="16dp" android:paddingEnd="16dp" android:textSize="24dp" android:fontVariationSettings="'wght' 500" />
+</LinearLayout>

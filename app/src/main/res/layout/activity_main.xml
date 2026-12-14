@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home screen. Drawn at 1280 x 720 and scaled to the head unit by DesignCanvas.
+     Measurements follow the Lovable design study 1:1. -->
+<com.cleanyourdeck.DesignCanvas xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp">
+
+            <!-- Top bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="4dp">
+
+                <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/logo_bars" />
+                <TextView style="@style/T" android:layout_marginStart="8dp" android:text="CleanYourDeck"
+                    android:textSize="22dp" android:fontVariationSettings="'wght' 650" android:letterSpacing="-0.02"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+                <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+
+                <LinearLayout
+                    android:id="@+id/bt_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ln_bluetooth" android:tint="@color/bt_blue" />
+                    <TextView android:id="@+id/bt_name" style="@style/T.Secondary" android:layout_marginStart="10dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="260dp" android:text="Bluetooth" />
+                </LinearLayout>
+
+                <View android:layout_width="1dp" android:layout_height="22dp" android:layout_marginStart="22dp" android:layout_marginEnd="22dp" android:background="@color/border" />
+
+                <ImageView android:id="@+id/wifi" android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ln_wifi" android:tint="@color/text_dim" />
+
+                <ImageButton
+                    android:id="@+id/btn_settings"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="-14dp"
+                    android:background="@drawable/ripple_round"
+                    android:contentDescription="Open settings"
+                    android:padding="20dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ln_settings"
+                    android:tint="@color/text" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:background="@color/border" />
+
+            <!-- Content -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="562dp"
+                android:layout_marginTop="24dp"
+                android:orientation="horizontal">
+
+                <!-- Now playing card -->
+                <LinearLayout
+                    android:id="@+id/np_card"
+                    android:layout_width="720dp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:paddingStart="28dp"
+                    android:paddingTop="26dp"
+                    android:paddingEnd="28dp"
+                    android:paddingBottom="8dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="24dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <TextView android:id="@+id/np_eyebrow" style="@style/T.Eyebrow" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Now playing" />
+                        <ImageView android:id="@+id/np_source_icon" android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ln_bluetooth" android:tint="@color/text_dim" />
+                        <TextView android:id="@+id/np_source" style="@style/T" android:layout_marginStart="8dp" android:textSize="18dp" android:textColor="@color/text_dim"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bluetooth" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="314dp"
+                        android:layout_marginTop="26dp"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/np_art"
+                            android:layout_width="314dp"
+                            android:layout_height="314dp"
+                            android:background="@drawable/bg_art"
+                            android:clipToOutline="true"
+                            android:outlineProvider="background"
+                            android:scaleType="centerCrop" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="28dp"
+                            android:layout_weight="1"
+                            android:gravity="center_vertical"
+                            android:orientation="vertical">
+
+                            <TextView android:id="@+id/np_kicker" style="@style/T.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your drive, your soundtrack" />
+                            <TextView android:id="@+id/np_title" style="@style/T.SongTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Nothing playing" />
+                            <TextView android:id="@+id/np_artist" style="@style/T" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textSize="24dp" android:fontVariationSettings="'wght' 500" />
+                            <TextView android:id="@+id/np_album" style="@style/T.Secondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textSize="22dp" />
+                            <TextView android:id="@+id/np_line" style="@style/T.Secondary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:maxLines="2" android:textSize="18dp" />
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:gravity="center_vertical" android:orientation="horizontal">
+                                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ln_audio_lines" android:tint="@color/beige" />
+                                <TextView android:id="@+id/np_status" style="@style/T" android:layout_marginStart="10dp" android:textColor="@color/beige" android:textSize="18dp" android:fontVariationSettings="'wght' 500"
+                                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ready to play" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <SeekBar
+                        android:id="@+id/np_seek"
+                        android:layout_width="match_parent"
+                        android:layout_height="24dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@null"
+                        android:paddingStart="0dp"
+                        android:paddingEnd="0dp"
+                        android:progressDrawable="@drawable/seek_progress"
+                        android:splitTrack="false"
+                        android:thumb="@drawable/seek_thumb"
+                        android:thumbOffset="0dp" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="20dp" android:layout_marginTop="4dp" android:orientation="horizontal">
+                        <TextView android:id="@+id/np_elapsed" style="@style/T.Meta" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" />
+                        <TextView android:id="@+id/np_total" style="@style/T.Meta" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="88dp"
+                        android:layout_marginTop="14dp"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+                        <ImageButton android:id="@+id/np_shuffle" style="@style/IconBtn" android:src="@drawable/ln_shuffle" android:tint="@color/text_dim" android:contentDescription="Shuffle" />
+                        <ImageButton android:id="@+id/np_prev" style="@style/IconBtn" android:layout_marginStart="16dp" android:src="@drawable/ic_prev" android:padding="20dp" android:contentDescription="Previous song" />
+                        <ImageButton android:id="@+id/np_play" android:layout_width="88dp" android:layout_height="88dp" android:layout_marginStart="16dp" android:background="@drawable/bg_play"
+                            android:padding="26dp" android:scaleType="fitCenter" android:src="@drawable/ic_play" android:tint="@color/bg" android:contentDescription="Play or pause" />
+                        <ImageButton android:id="@+id/np_next" style="@style/IconBtn" android:layout_marginStart="16dp" android:src="@drawable/ic_next" android:padding="20dp" android:contentDescription="Next song" />
+                        <ImageButton android:id="@+id/np_repeat" style="@style/IconBtn" android:layout_marginStart="16dp" android:src="@drawable/ln_repeat" android:tint="@color/text_dim" android:contentDescription="Repeat" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Right column -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="28dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/clock_row"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextClock android:id="@+id/clock" style="@style/T.Clock" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:format12Hour="h:mm" android:format24Hour="HH:mm" />
+                        <TextClock android:id="@+id/ampm" style="@style/T" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp"
+                            android:format12Hour="a" android:format24Hour="" android:textColor="@color/beige" android:textSize="22dp" android:fontVariationSettings="'wght' 600" />
+                    </LinearLayout>
+
+                    <TextClock style="@style/T.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                        android:format12Hour="EEEE, d MMMM" android:format24Hour="EEEE, d MMMM" android:textSize="22dp" />
+
+                    <!-- 2 x 2 tiles -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="145dp" android:layout_marginTop="26dp" android:orientation="horizontal">
+                        <include android:id="@+id/tile_map" layout="@layout/tile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                        <Space android:layout_width="12dp" android:layout_height="1dp" />
+                        <include android:id="@+id/tile_bt" layout="@layout/tile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="145dp" android:layout_marginTop="13dp" android:orientation="horizontal">
+                        <include android:id="@+id/tile_music" layout="@layout/tile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                        <Space android:layout_width="12dp" android:layout_height="1dp" />
+                        <include android:id="@+id/tile_apps" layout="@layout/tile" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                    </LinearLayout>
+
+                    <!-- Home / Work -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="68dp" android:layout_marginTop="17dp" android:orientation="horizontal">
+                        <include android:id="@+id/btn_home" layout="@layout/place_button" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                        <Space android:layout_width="12dp" android:layout_height="1dp" />
+                        <include android:id="@+id/btn_work" layout="@layout/place_button" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="15dp" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:background="@color/border" />
+
+            <!-- Status strip: "Connected. Ready for the road." or the trip in progress -->
+            <LinearLayout
+                android:id="@+id/status_strip"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_row"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp">
+                <ImageView android:id="@+id/status_icon" android:layout_width="8dp" android:layout_height="8dp" android:src="@drawable/dot_green" />
+                <TextView android:id="@+id/status_text" style="@style/T" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1"
+                    android:textColor="@color/text_dim" android:textSize="18dp" android:text="Connected. Ready for the road." />
+                <TextView android:id="@+id/status_right" style="@style/T.Eyebrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_dim" android:text="Make yourself at home" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</com.cleanyourdeck.DesignCanvas>

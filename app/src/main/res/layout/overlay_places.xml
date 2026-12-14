@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Edit Home / Work addresses. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/scrim"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="738dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="44dp"
+        android:background="@drawable/bg_dialog"
+        android:clickable="true"
+        android:elevation="24dp"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <TextView style="@style/T.Eyebrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your places" />
+        <TextView style="@style/T.ScreenTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Home &amp; Work" />
+
+        <TextView style="@style/T.Meta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:text="Home" />
+        <EditText android:id="@+id/place_home" style="@style/T.Body" android:layout_width="match_parent" android:layout_height="64dp" android:layout_marginTop="10dp"
+            android:background="@drawable/bg_search" android:hint="Address or place name" android:imeOptions="actionNext" android:inputType="textPostalAddress"
+            android:paddingStart="20dp" android:paddingEnd="20dp" android:textColorHint="@color/text_dim" />
+
+        <TextView style="@style/T.Meta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Work" />
+        <EditText android:id="@+id/place_work" style="@style/T.Body" android:layout_width="match_parent" android:layout_height="64dp" android:layout_marginTop="10dp"
+            android:background="@drawable/bg_search" android:hint="Address or place name" android:imeOptions="actionDone" android:inputType="textPostalAddress"
+            android:paddingStart="20dp" android:paddingEnd="20dp" android:textColorHint="@color/text_dim" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="64dp" android:layout_marginTop="28dp" android:gravity="end" android:orientation="horizontal">
+            <TextView android:id="@+id/places_cancel" style="@style/T.Body" android:layout_width="140dp" android:layout_height="64dp" android:background="@drawable/bg_button" android:gravity="center" android:text="Cancel" />
+            <TextView android:id="@+id/places_save" style="@style/T.Body" android:layout_width="140dp" android:layout_height="64dp" android:layout_marginStart="16dp" android:background="@drawable/bg_beige" android:gravity="center" android:textColor="@color/bg" android:text="Save" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

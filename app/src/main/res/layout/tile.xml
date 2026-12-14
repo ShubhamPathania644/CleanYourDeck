@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home tile: icon top-left, accessory top-right, title + subtitle at the bottom (232 x 145). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="232dp"
+    android:layout_height="145dp"
+    android:background="@drawable/bg_tile"
+    android:clickable="true"
+    android:focusable="true"
+    android:padding="20dp">
+
+    <ImageView android:id="@+id/tile_icon" android:layout_width="30dp" android:layout_height="30dp" android:tint="@color/beige" />
+
+    <ImageView android:id="@+id/tile_accessory" android:layout_width="20dp" android:layout_height="20dp" android:layout_gravity="end|top" android:layout_marginTop="4dp"
+        android:src="@drawable/ln_arrow_up_right" android:tint="@color/text_dim" android:visibility="gone" />
+
+    <ImageView android:id="@+id/tile_dot" android:layout_width="8dp" android:layout_height="8dp" android:layout_gravity="end|top" android:layout_marginTop="10dp" android:layout_marginEnd="4dp"
+        android:src="@drawable/dot_green" android:visibility="gone" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:orientation="vertical">
+        <TextView android:id="@+id/tile_title" style="@style/T.TileLabel" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/tile_sub" style="@style/T.Meta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" />
+    </LinearLayout>
+</FrameLayout>
