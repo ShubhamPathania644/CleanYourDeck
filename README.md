@@ -11,7 +11,7 @@ keep their own icons and colours.
 ## Download
 
 Get **`CleanYourDeck-0.3.0.apk`** (about 180 KB) from the
-[latest release](https://github.com/ShubhamPathania644/CleanYourDeck/releases/latest). To install it:
+[latest release](https://github.com/TheShubhamPathania/CleanYourDeck/releases/latest). To install it:
 - **From a laptop:** use `./carclean.sh install --apk CleanYourDeck-0.3.0.apk`. You don't need to build anything.
 - **From a pendrive:** open the APK with the car screen's file manager.
 
